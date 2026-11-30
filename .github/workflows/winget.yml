@@ -1,8 +1,8 @@
 name: winget
 
 on:
-  release:
-    types: [published]
+  # The automatic `release: published` trigger is disabled in this fork: its
+  # releases are not submitted to WinGet. Run it by hand when needed.
   workflow_dispatch:
     inputs:
       tag:
