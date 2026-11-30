@@ -8,6 +8,20 @@ copia la sección de la versión que se publica a la release de GitHub.
 
 ## [Unreleased]
 
+## [0.1.29]
+
+### English
+
+- Point auto-updater, repository links, and wallpaper catalog origin to `lightKic/Muelle`.
+
+- Use independent Tauri updater signing key and disable automatic WinGet workflow triggers.
+
+### Español
+
+- Apunta el actualizador automático, los enlaces del repositorio y el origen de fondos de pantalla a `lightKic/Muelle`.
+
+- Usa una clave de firma propia para el actualizador de Tauri y desactiva el disparo automático de WinGet.
+
 ## [0.1.28]
 
 ### English
